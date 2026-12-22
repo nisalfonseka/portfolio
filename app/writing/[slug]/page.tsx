@@ -3,22 +3,28 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { ArrowRight } from "lucide-react"
 import { Breadcrumbs } from "@/components/breadcrumbs"
+import { IndustryGuideArticle } from "@/components/industry-guide-article"
 import { StructuredData } from "@/components/structured-data"
 import { notes } from "@/lib/content"
+import { industryGuides } from "@/lib/industry-guides"
 import { absoluteUrl, createPageMetadata, personSchemaId, websiteSchemaId } from "@/lib/seo"
 
 type Props = { params: Promise<{ slug: string }> }
 
-export function generateStaticParams() { return notes.map((note) => ({ slug: note.slug })) }
+export function generateStaticParams() { return [...notes, ...industryGuides].map((item) => ({ slug: item.slug })) }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
+  const guide = industryGuides.find((item) => item.slug === slug)
+  if (guide) return createPageMetadata({ title: guide.seoTitle, description: guide.metaDescription, path: `/writing/${slug}`, type: "article" })
   const note = notes.find((item) => item.slug === slug)
   return note ? createPageMetadata({ title: note.title, description: note.intro, path: `/writing/${slug}`, type: "article" }) : { title: "Writing" }
 }
 
 export default async function NotePage({ params }: Props) {
   const { slug } = await params
+  const guide = industryGuides.find((item) => item.slug === slug)
+  if (guide) return <IndustryGuideArticle guide={guide} />
   const note = notes.find((item) => item.slug === slug)
   if (!note) notFound()
   const canonicalUrl = absoluteUrl(`/writing/${note.slug}`)

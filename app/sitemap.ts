@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next"
 import { getSiteContent } from "@/lib/content-store"
 import { hasProjectPage, notes, servicePages } from "@/lib/content"
+import { industryGuides } from "@/lib/industry-guides"
 import { absoluteUrl } from "@/lib/seo"
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -26,5 +27,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...projects.filter((project) => hasProjectPage(project.slug)).map((project) => ({ url: absoluteUrl(`/work/${project.slug}`), lastModified: contentUpdated, changeFrequency: "monthly" as const, priority: 0.8 })),
     ...servicePages.map((service) => ({ url: absoluteUrl(`/services/${service.slug}`), lastModified: servicesUpdated, changeFrequency: "monthly" as const, priority: 0.8 })),
     ...notes.map((note) => ({ url: absoluteUrl(`/writing/${note.slug}`), lastModified: new Date(note.date), changeFrequency: "yearly" as const, priority: 0.65 })),
+    ...industryGuides.map((guide) => ({ url: absoluteUrl(`/writing/${guide.slug}`), lastModified: new Date(guide.date), changeFrequency: "monthly" as const, priority: 0.75 })),
   ]
 }
