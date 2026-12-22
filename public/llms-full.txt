@@ -44,6 +44,15 @@ Nisal Fonseka is an AI Application Engineer based in Colombo, Sri Lanka. His wor
 - [Document AI](https://nisalfonseka.com/services/document-ai-solutions-sri-lanka): Extracts, sorts, summarizes and searches business documents with review for uncertain cases.
 - [Sinhala and multilingual AI](https://nisalfonseka.com/services/multilingual-ai-solutions-sri-lanka): Builds language-aware features for Sinhala, English and multilingual user workflows.
 
+## Industry guides
+
+- [How Sri Lankan logistics companies can automate invoices and delivery documents](https://nisalfonseka.com/writing/ai-automation-logistics-sri-lanka): How logistics and transport companies in Sri Lanka can use AI to read invoices and delivery notes, match them to jobs and flag mismatches for review.
+- [AI automation for distributors and wholesalers: orders, stock and reports](https://nisalfonseka.com/writing/ai-automation-distributors-sri-lanka): How Sri Lankan distributors and wholesalers can use AI to turn messages into draft orders, catch unclear items and prepare daily sales and stock reports.
+- [How accounting firms can extract data from client invoices and receipts](https://nisalfonseka.com/writing/ai-accounting-firms-sri-lanka): How accounting firms in Sri Lanka can use AI to extract invoice and receipt data, catch duplicates and arithmetic errors, and keep accountants in control.
+- [AI product search for online stores: lessons from building SamadhiRice.lk](https://nisalfonseka.com/writing/ai-ecommerce-sri-lanka): What Nisal Fonseka learned building the AI Rice Finder for SamadhiRice.lk, and how online stores in Sri Lanka can add AI product search that stays accurate.
+- [AI for hotels and tour operators: enquiries, itineraries and staff knowledge](https://nisalfonseka.com/writing/ai-hotels-tour-operators-sri-lanka): How Sri Lankan hotels and tour operators can use AI to sort enquiries, draft itineraries from approved rates and answer staff questions, with people in control.
+- [RAG assistants for companies with too many policies and manuals](https://nisalfonseka.com/writing/rag-company-knowledge-sri-lanka): How organisations in Sri Lanka can use RAG assistants to answer staff questions from policies and manuals, with sources, access control and honest testing.
+
 ## Contact
 
 - [Project enquiry](https://nisalfonseka.com/contact): Contact form for AI and full-stack work.
